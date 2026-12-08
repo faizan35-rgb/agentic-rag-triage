@@ -1,0 +1,37 @@
+﻿# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Vector stores, lexical indexes & serialized artifacts
+*.faiss
+*.index
+*.idx
+*.pkl
+*.bin
+*.sqlite3
+*.db
+data/index/
+chroma_db/
+.chroma/
+
+# Generated processed outputs & experiment results (keep folder placeholders)
+data/processed/*
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
